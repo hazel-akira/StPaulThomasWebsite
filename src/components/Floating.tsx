@@ -8,7 +8,7 @@ export const Floating  = () => (
     {/* Enroll button (fixed, bouncing) */}
     <div className="fixed bottom-8 left-10 z-50 animate-bounce">
       <a
-        href="https://www.pioneergroupofschools.co.ke/apply"
+        href="https://www.pioneerschools.co.ke/apply"
         target="_blank"
         rel="noopener noreferrer"
         className="
