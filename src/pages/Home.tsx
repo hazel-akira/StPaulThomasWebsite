@@ -20,7 +20,7 @@ const Home: React.FC = () => {
         show={showModal}
       
         imageSrc="/images/modal.jpg"
-        enquiryUrl="https://www.pioneerschools.co.ke/apply"
+        enquiryUrl="https://www.pioneerschools.ac.ke/apply"
         onClose={() => setShowModal(false)}
       />
 
