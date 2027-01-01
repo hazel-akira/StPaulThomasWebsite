@@ -175,7 +175,7 @@ export default function App() {
         target="2026-01-29T23:59:59+03:00"
         start="2025-12-11T00:00:00+03:00"
         ctaText="Apply for Upper Primary"
-        ctaHref="https://enquireto.pioneergroupofschools.co.ke/main/register?school=stpaulthomasacademy.co.ke"
+        ctaHref="https://www.pioneerschools.co.ke/apply"
         heading="Grade 4-6 admissions close in"
       />
     </>
